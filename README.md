@@ -1,16 +1,16 @@
-# ZaviTools – Free Online Tools & Calculators
+ZaviTools – Free Online Tools & Calculators
 
-**ZaviTools** is a free online tools and calculators platform that helps users complete everyday digital tasks quickly and easily.
+ZaviTools is a free online tools and calculators platform that helps users complete everyday digital tasks quickly and easily.
 
-🌐 **Website:** https://zavitools.com/
+🌐Website: https://zavitools.com/
 
-## About ZaviTools
+About ZaviTools
 
 ZaviTools provides a growing collection of free online tools designed for developers, students, professionals, and everyday internet users. The platform brings useful digital utilities and calculators together in one convenient place.
 
 Whether you need to perform calculations, work with text, explore developer utilities, or use security-related tools, ZaviTools aims to make everyday online tasks simpler.
 
-## Explore Our Tool Categories
+Explore Free Online Tools by Category
 
 Discover online utilities across different categories, including:
 
